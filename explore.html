@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Explore Campus | Smart Campus Navigator</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="crest">✦</span><span><strong>EMERSON UNIVERSITY</strong><small>MULTAN</small></span></a><a class="project-brand" href="index.html"><span class="pin">⌖</span><span><strong>Smart Campus Navigator</strong><small>Find · Navigate · Explore</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="explore.html">Explore Campus</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav></header>
+<main>
+<section class="explore-banner"><div><p class="eyebrow">DISCOVER YOUR UNIVERSITY</p><h1>Explore <span>Campus</span></h1><p>Find your destination easily with our campus navigation system.</p></div></section>
+<section class="planner section-wrap">
+ <div class="planner-card"><div class="planner-heading"><span>⌖</span><h2>Plan Your Route</h2></div>
+  <div class="planner-body"><div class="select-grid"><label>From<select id="fromLocation"><option value="">Select starting point</option></select></label><label>To<select id="toLocation"><option value="">Select destination</option></select></label></div>
+   <div class="quick-links"><button data-quick="Main Gate">Main Gate</button><button data-quick="Library">Library</button><button data-quick="Canteen">Canteen</button><button data-quick="Print Shop">Print Shop</button><button data-quick="Play Ground">Play Ground</button><button data-quick="Main Building">Main Building</button></div>
+   <div id="room-area" class="room-area" hidden><label for="roomSelect">Room / Office (if known)</label><select id="roomSelect"><option value="">Choose a room or office</option></select></div>
+   <button class="gold-button route-button" id="routeButton">Get Directions <span>→</span></button>
+   <div id="routeResult" class="route-result" aria-live="polite"><strong>Your route details will appear here.</strong><p>Select a starting point and destination to begin.</p></div>
+  </div>
+ </div>
+ <aside class="map-card"><div class="map-title">▦ &nbsp; Campus Map Preview</div><div class="schematic-map"><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div><div class="map-green green-a"></div><div class="map-green green-b"></div><div class="map-building b1">Academic Block</div><div class="map-building b2">Main Building</div><div class="map-building b3">Library</div><div class="map-building b4">Facilities</div><div class="map-dot dot-a"></div><div class="map-dot dot-b"></div><div class="map-path"></div></div><p class="map-note">Illustrative campus layout — not to scale. Exact map routes will be enabled after verified campus coordinates are added.</p></aside>
+</section>
+<section class="directory section-wrap"><div class="directory-head"><div><p class="eyebrow dark-eyebrow">CAMPUS DIRECTORY</p><h2>Explore <span>Locations</span></h2></div><input id="searchLocations" type="search" placeholder="Search departments or facilities…" aria-label="Search locations"></div><div id="locationGrid" class="location-grid"></div></section>
+</main><footer><span>© <span id="year"></span> Emerson University Multan · Smart Campus Navigator</span><a href="index.html">Back to Home ↑</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
